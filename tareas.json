@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "titulo": "Estudiar Node.js",
+    "descripcion": "",
+    "categoria": "Estudio",
+    "estado": "pendiente",
+    "fechaCreacion": "2026-08-22"
+  },
+  {
+    "id": 2,
+    "titulo": "Aprender Flutter",
+    "descripcion": "",
+    "categoria": "Proyectos",
+    "estado": "pendiente",
+    "fechaCreacion": "2026-08-22"
+  },
+  {
+    "id": 3,
+    "titulo": "Demo 5",
+    "descripcion": "",
+    "categoria": "Personal",
+    "dificultad": "Facil",
+    "estado": "pendiente",
+    "fechaCreacion": "2026-08-22"
+  }
+]
