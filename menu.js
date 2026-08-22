@@ -213,7 +213,7 @@ async function iniciar() {
   const { rl, preguntar } = crearInterfaz();
 
   console.log(`\n${COLOR.bold}${COLOR.amarillo}╔════════════════════╗`);
-  console.log(`${COLOR.bold}${COLOR.azul}║     TO-DO-LIST     ║`);
+  console.log(`${COLOR.bold}${COLOR.amarillo}║     TO-DO-LIST     ║`);
   console.log(`${COLOR.bold}${COLOR.amarillo}╚════════════════════╝${COLOR.reset}`);
 
   let activo = true;
