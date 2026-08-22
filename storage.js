@@ -17,7 +17,7 @@ function cargarTareas() {
     const contenido = fs.readFileSync(ARCHIVO, "utf-8");
     return JSON.parse(contenido);
   } catch (error) {
-    console.error("⚠️  Error al leer tareas.json:", error.message);
+    console.error("Error al leer tareas.json:", error.message);
     return [];
   }
 }

@@ -65,6 +65,14 @@ async function accionAgregarTarea(preguntar) {
   console.log(`\n${COLOR.bold}── Nueva Tarea ──${COLOR.reset}`);
 
   const titulo      = await preguntar("  Título: ");
+  if (!titulo || titulo.trim() === "") {
+  console.log(`\n${COLOR.rojo}El título es obligatorio.${COLOR.reset}`);
+  return;
+}
+if (/^\d+$/.test(titulo.trim())) {
+  console.log(`\n${COLOR.rojo}El título no puede ser solo números.${COLOR.reset}`);
+  return;
+}
   const descripcion = await preguntar("  Descripción (opcional): ");
 
   console.log("  Categorías disponibles:");
